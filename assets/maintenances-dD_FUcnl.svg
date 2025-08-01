@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="59.72"
+   height="55.068"
+   viewBox="0 0 59.72 55.068"
+   version="1.1"
+   id="svg30"
+   sodipodi:docname="maintenances.svg"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)">
+  <metadata
+     id="metadata34">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1600"
+     inkscape:window-height="800"
+     id="namedview32"
+     showgrid="false"
+     inkscape:zoom="4.2856105"
+     inkscape:cx="3.8427036"
+     inkscape:cy="27.534"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg30" />
+  <defs
+     id="defs7">
+    <linearGradient
+       id="linear-gradient"
+       x1="0.5"
+       x2="0.5"
+       y2="1"
+       gradientUnits="objectBoundingBox">
+      <stop
+         offset="0"
+         stop-color="#c9107a"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-color="#9a0162"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       gradientUnits="objectBoundingBox"
+       y2="1"
+       x2="0.5"
+       x1="0.5"
+       id="linearGradient879"
+       y1="0"
+       spreadMethod="pad">
+      <stop
+         id="stop875"
+         stop-color="#c9107a"
+         offset="0" />
+      <stop
+         id="stop877"
+         stop-color="#9a0162"
+         offset="1"
+         style="stop-color:#ed1b24;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient879"
+       id="linearGradient880"
+       x1="-103.01971"
+       y1="368.45901"
+       x2="-43.254204"
+       y2="368.45901"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     id="Group_1187"
+     data-name="Group 1187"
+     transform="translate(102.994,-340.923)"
+     style="fill-opacity:1.0;fill:url(#linearGradient880)">
+    <g
+       id="Group_1185"
+       data-name="Group 1185"
+       transform="translate(-92.467,340.923)"
+       style="fill-opacity:1.0;fill:url(#linearGradient880)">
+      <path
+         id="Path_315"
+         data-name="Path 315"
+         d="m -82.293,342.526 a 19.433,19.433 0 0 0 -5.842,4.181 c 0.813,0.358 1.627,0.7 2.439,0.992 a 19.921,19.921 0 0 1 3.403,-5.173 z"
+         transform="translate(93.498,-340.812)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_316"
+         data-name="Path 316"
+         d="m -87.923,359.956 h -5.227 a 19.251,19.251 0 0 0 3.914,10.628 c 1.022,-0.469 2.046,-0.9 3.069,-1.278 a 30.2,30.2 0 0 1 -1.756,-9.35 z"
+         transform="translate(93.15,-339.602)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_317"
+         data-name="Path 317"
+         d="m -65.6,348.507 c -1.988,-4.222 -5.022,-7.088 -8.474,-7.584 v 8.983 a 32.544,32.544 0 0 0 8.474,-1.399 z"
+         transform="translate(94.474,-340.923)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_318"
+         data-name="Path 318"
+         d="m -88.136,371.539 a 19.455,19.455 0 0 0 5.843,4.182 19.917,19.917 0 0 1 -3.4,-5.175 c -0.816,0.297 -1.629,0.635 -2.443,0.993 z"
+         transform="translate(93.498,-338.868)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_319"
+         data-name="Path 319"
+         d="m -86.167,349.295 c -1.023,-0.376 -2.046,-0.808 -3.069,-1.278 a 19.251,19.251 0 0 0 -3.914,10.629 h 5.227 a 30.209,30.209 0 0 1 1.756,-9.351 z"
+         transform="translate(93.15,-340.431)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_320"
+         data-name="Path 320"
+         d="m -74.072,377.571 c 3.452,-0.5 6.487,-3.362 8.475,-7.584 a 32.559,32.559 0 0 0 -8.475,-1.4 z"
+         transform="translate(94.474,-339.004)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_321"
+         data-name="Path 321"
+         d="m -83.983,370.013 c 1.988,4.208 5.018,7.063 8.461,7.557 v -8.977 a 33.346,33.346 0 0 0 -8.461,1.42 z"
+         transform="translate(93.786,-339.003)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_322"
+         data-name="Path 322"
+         d="m -75.522,340.923 c -3.443,0.494 -6.472,3.35 -8.461,7.557 a 33.362,33.362 0 0 0 8.461,1.42 z"
+         transform="translate(93.786,-340.923)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_323"
+         data-name="Path 323"
+         d="m -75.364,351.431 a 35.457,35.457 0 0 1 -9.282,-1.587 28.41,28.41 0 0 0 -1.615,8.675 h 10.9 z"
+         transform="translate(93.628,-340.304)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_324"
+         data-name="Path 324"
+         d="m -74.072,367.037 a 34.579,34.579 0 0 1 9.294,1.561 28.433,28.433 0 0 0 1.6,-8.643 h -10.9 z"
+         transform="translate(94.474,-339.602)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_325"
+         data-name="Path 325"
+         d="m -63.174,358.517 a 28.434,28.434 0 0 0 -1.6,-8.644 34.586,34.586 0 0 1 -9.294,1.561 v 7.082 z"
+         transform="translate(94.474,-340.302)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_326"
+         data-name="Path 326"
+         d="m -86.261,359.956 a 28.409,28.409 0 0 0 1.615,8.674 35.458,35.458 0 0 1 9.282,-1.587 v -7.087 z"
+         transform="translate(93.628,-339.602)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_327"
+         data-name="Path 327"
+         d="m -67.472,375.723 a 19.432,19.432 0 0 0 5.854,-4.191 c -0.812,-0.365 -1.623,-0.709 -2.438,-1.009 a 19.906,19.906 0 0 1 -3.416,5.2 z"
+         transform="translate(94.932,-338.869)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_328"
+         data-name="Path 328"
+         d="m -61.767,358.645 h 5.228 a 19.253,19.253 0 0 0 -3.911,-10.623 c -1.019,0.477 -2.04,0.918 -3.065,1.3 a 30.211,30.211 0 0 1 1.748,9.323 z"
+         transform="translate(95.206,-340.43)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_329"
+         data-name="Path 329"
+         d="m -63.514,369.279 c 1.024,0.382 2.046,0.821 3.066,1.3 a 19.257,19.257 0 0 0 3.91,-10.622 h -5.228 a 30.2,30.2 0 0 1 -1.748,9.322 z"
+         transform="translate(95.206,-339.602)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+      <path
+         id="Path_330"
+         data-name="Path 330"
+         d="m -61.619,346.716 a 19.46,19.46 0 0 0 -5.852,-4.191 19.948,19.948 0 0 1 3.415,5.2 c 0.813,-0.3 1.626,-0.643 2.437,-1.009 z"
+         transform="translate(94.932,-340.812)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+    </g>
+    <path
+       id="Path_331"
+       data-name="Path 331"
+       d="m -80.969,383.423 a 8.142,8.142 0 0 0 -2.442,-3.976 l -10.62,-7.338 a 1.77,1.77 0 0 0 -2.552,0.289 c -0.668,0.869 -0.638,2.32 0.934,3.6 l 3.042,2.316 c 1.132,0.863 1.574,1.636 1.212,2.12 -0.215,0.287 -0.7,0.405 -1.415,-0.122 l -3.69,-2.855 a 5.111,5.111 0 0 1 -1.286,-1.366 4.679,4.679 0 0 1 -0.66,-4.079 3.3,3.3 0 0 1 1.938,-2 l -2.5,-9.042 a 2.868,2.868 0 0 0 -1.773,-2.3 1.651,1.651 0 0 0 -1.646,0.277 2.272,2.272 0 0 0 -0.481,2.234 l 3.08,14.946 a 3.563,3.563 0 0 0 1.155,2.213 l 10.237,9.739 c 1.7,1.618 1.874,1.838 2.374,4.274 l 0.5,2.418 h 9.012 z"
+       transform="translate(0,1.224)"
+       inkscape:connector-curvature="0"
+       style="fill:url(#linearGradient880);fill-opacity:1.0" />
+    <g
+       id="Group_1186"
+       data-name="Group 1186"
+       transform="translate(-69.483,359.907)"
+       style="fill-opacity:1.0;fill:url(#linearGradient880)">
+      <path
+         id="Path_332"
+         data-name="Path 332"
+         d="m -47.674,358.779 a 2.811,2.811 0 0 0 -1.732,2.254 l -2.449,9.016 a 3.328,3.328 0 0 1 1.947,2.007 4.64,4.64 0 0 1 -0.643,4.042 5.007,5.007 0 0 1 -1.276,1.358 l -3.654,2.827 c -0.721,0.53 -1.2,0.411 -1.419,0.123 -0.363,-0.483 0.075,-1.251 1.2,-2.108 l 3.03,-2.306 c 1.542,-1.254 1.567,-2.694 0.9,-3.559 a 1.764,1.764 0 0 0 -2.541,-0.306 l -10.589,7.309 a 7.961,7.961 0 0 0 -2.365,3.89 l -0.011,0.031 -4.384,11.4 h 9.006 l 0.5,-2.506 c 0.487,-2.424 0.657,-2.642 2.345,-4.25 l 10.117,-9.638 a 3.525,3.525 0 0 0 1.17,-2.223 l 2.988,-14.863 a 2.265,2.265 0 0 0 -0.5,-2.226 1.663,1.663 0 0 0 -1.64,-0.272 z"
+         transform="translate(71.657,-358.675)"
+         inkscape:connector-curvature="0"
+         style="fill:url(#linearGradient880);fill-opacity:1.0" />
+    </g>
+  </g>
+</svg>
